@@ -19,6 +19,32 @@ Signed-By: /usr/share/keyrings/bianbu-archive-keyring.gpg
 - 使用此源即可安装到后续的 V4.0.x（如 V4.0.1）发布的包。
 - 如需下载源码，请将`Types: deb`改成`Types: deb deb-src`。
 
+## V4.0.9 更新说明
+
+发布日期：2026-12-08
+
+对应的**BSP**版本：[V1.0.11](https://spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/buildroot/k3_buildroot/release_notes/bl-v1.0.y.md)
+
+### LXQt桌面
+
+- 修复锁屏解锁后系统无法正常休眠的问题
+- 修复锁屏界面偶发不显示的问题，锁屏服务未就绪时不再直接放行
+- 修复多屏重新配置后鼠标位置错乱、窗口标题与窗口生命周期异常的问题
+- 修复音量调节操作超时后音量面板失去响应的问题
+- 优化 x86 应用在 RISC-V 平台上的运行兼容性与性能
+
+### Bianbu 基础组件
+
+- 修复登录界面反复激活造成的卡顿，堵住升级流程中可能进入 root shell 的不安全输入
+- 新增 OpenCV 4.10 计算机视觉库
+- 优化 RISC-V 上的字符串处理与 Base64 编解码性能
+
+### AI推理
+- llama.cpp：VLM/ASR 只支持双 GGUF（文本 GGUF + mmproj），不再走 ONNX 编码器路径；TTS 走 `llama-tts` 的文本 GGUF + audio mmproj（codec/vocoder）；deb 也不再依赖 `spacemit-onnxruntime`
+- llama.cpp 性能：较 v4.0.8 整体变快 29.15%（跨模型几何均值），其中 LLM 约 +5.7%、embed 约 +135%、rerank 约 +191%
+- ONNX 4 线程：较 v4.0.8 变快 20.36%
+- ONNX 8 线程：较同版本 4 线程变快 24.65%
+
 ## V4.0.8 更新说明
 
 发布日期：2026-10-22
