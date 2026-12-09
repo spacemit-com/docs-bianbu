@@ -40,8 +40,6 @@ Signed-By: /usr/share/keyrings/bianbu-archive-keyring.gpg
 - 优化 RISC-V 上的字符串处理与 Base64 编解码性能
 
 ### AI推理
-- llama.cpp：VLM/ASR 只支持双 GGUF（文本 GGUF + mmproj），不再走 ONNX 编码器路径；TTS 走 `llama-tts` 的文本 GGUF + audio mmproj（codec/vocoder）；deb 也不再依赖 `spacemit-onnxruntime`
-- llama.cpp 性能：较 v4.0.8 整体变快 29.15%（跨模型几何均值），其中 LLM 约 +5.7%、embed 约 +135%、rerank 约 +191%
 - ONNX 4 线程：较 v4.0.8 变快 20.36%
 - ONNX 8 线程：较同版本 4 线程变快 24.65%
 
