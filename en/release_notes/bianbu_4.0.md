@@ -19,6 +19,31 @@ Signed-By: /usr/share/keyrings/bianbu-archive-keyring.gpg
 - Using this repository enables installation of packages released in subsequent V4.0.x versions, such as V4.0.1.
 - To download source packages, change `Types: deb` to `Types: deb deb-src`.
 
+## V4.0.9 Release Notes
+
+**Release Date:** 2026-12-08
+
+The corresponding **BSP version:** [V1.0.11](https://spacemit.com/community/document/info?lang=en&nodepath=software/SDK/buildroot/k3_buildroot/release_notes/bl-v1.0.y.md)
+
+### LXQt Desktop
+
+- Fixed an issue where the system could not suspend normally after unlocking the lock screen.
+- Fixed an intermittent issue where the lock screen was not displayed; access is no longer granted while the lock screen service is not ready.
+- Fixed incorrect mouse position and abnormal window titles and window lifecycle after reconfiguring multiple displays.
+- Fixed an issue where the volume panel stopped responding after a volume adjustment timed out.
+- Improved the compatibility and performance of x86 applications on RISC-V.
+
+### Bianbu Core Components
+
+- Fixed stuttering caused by repeated activation of the login screen, and closed an insecure input path that could reach a root shell during the upgrade process.
+- Added the OpenCV 4.10 computer vision library.
+- Improved string processing and Base64 encoding/decoding performance on RISC-V.
+
+### AI Inference
+
+- ONNX with 4 threads: 20.36% faster than V4.0.8.
+- ONNX with 8 threads: 24.65% faster than 4 threads in the same version.
+
 ## V4.0.8 Release Notes
 
 **Release Date:** 2026-10-22
