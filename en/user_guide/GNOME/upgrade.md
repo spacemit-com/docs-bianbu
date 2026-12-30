@@ -36,7 +36,7 @@ Both **Bianbu GNOME Desktop Version** and **Bianbu NAS** support online upgrades
 > **Note:**
 >
 > - **Do not interrupt or force-close** the update process, as this may lead to system inconsistencies or corrupted packages.
-> - If you encounter any issues during the upgrade, please refer to the [FAQs](../../faqs.md#update).
+> - If you encounter any issues during the upgrade, please refer to the [FAQs](../../faqs.md#system-update).
 
 ### Method 1: Launch GUI Upgrade via Terminal (Recommended)
 

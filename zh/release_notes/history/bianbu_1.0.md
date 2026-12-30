@@ -21,7 +21,7 @@ Bianbu V1.0 基于 **Ubuntu 23.10** 构建。由于 Ubuntu 社区已停止对 23
 ### 用户迁移建议
 
 为获得持续的功能更新、安全补丁及更完善的 RISC-V 平台支持，**建议用户尽快升级至 Bianbu V2.x 系列版本**。  
-具体升级方式请参考文档：**[用户指南 — 系统升级](/zh/user_guide/GNOME/upgrade.md)**。
+具体升级方式请参考文档：**[用户指南 — 系统升级](../../user_guide/GNOME/upgrade.md)**。
 
 ## V1.0 更新说明
 

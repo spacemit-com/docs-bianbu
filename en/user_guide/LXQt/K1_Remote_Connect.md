@@ -283,7 +283,7 @@ Log in by following the [**Ubuntu System Login**](#ubuntu-system-login) steps ab
 ##### Network Configuration
 
 - If Ethernet is connected: proceed to the next step.
-- If Ethernet is not connected: the system will be in an offline state. Go to [**First Use (Uninitialized) — Stage 1, Scenario 2**](#ubuntu-wifi-scene2) to complete network setup, then continue.
+- If Ethernet is not connected: the system will be in an offline state. Go to <a href="#ubuntu-wifi-scene2"><strong>First Use (Uninitialized) — Stage 1, Scenario 2</strong></a> to complete network setup, then continue.
 
 **Step 1:** Switch to the regular user account. The example below uses `bianbu` — replace it with the username you created during initialization:
 
@@ -393,9 +393,7 @@ The remote desktop will load and display the board's desktop environment.
 
 ## Windows 11
 
-Download the **MobaXterm** serial terminal tool from the official website:
-
-<https://mobaxterm.mobatek.net/>
+Download the [MobaXterm](https://mobaxterm.mobatek.net/) serial terminal tool.
 
 Also download either the **RealVNC** or **TigerVNC** client for the VNC connection.
 
@@ -663,7 +661,7 @@ Log in by following the [**Windows System Login**](#windows-system-login) steps 
 ##### Network Configuration
 
 - If Ethernet is connected: proceed to the next step.
-- If Ethernet is not connected: the system will be in an offline state. Go to [**First Use (Uninitialized) — Stage 1, Scenario 2**](#windows-wifi-scene2) to complete network setup, then continue.
+- If Ethernet is not connected: the system will be in an offline state. Go to <a href="#windows-wifi-scene2"><strong>First Use (Uninitialized) — Stage 1, Scenario 2</strong></a> to complete network setup, then continue.
 
 **Step 1:** Switch to the regular user account. The example below uses `bianbu` — replace it with the username you created during initialization:
 

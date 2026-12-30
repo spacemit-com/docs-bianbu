@@ -14,7 +14,7 @@ This guide describes how to build and package the Bianbu kernel and the other BS
 
 ## Environment Requirements
 
-- Cross compilation (x86_64 host): use the official toolchain, download at <http://archive.spacemit.com/toolchain/>, e.g. `spacemit-toolchain-linux-glibc-x86_64-v1.0.0.tar.xz`:
+- Cross compilation (x86_64 host): download the [official toolchain](https://archive.spacemit.com/toolchain/), e.g. `spacemit-toolchain-linux-glibc-x86_64-v1.0.0.tar.xz`:
 
   ```shell
   sudo tar -Jxf /path/to/spacemit-toolchain-linux-glibc-x86_64-v1.0.0.tar.xz -C /opt
