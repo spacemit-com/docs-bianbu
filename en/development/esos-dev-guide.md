@@ -361,4 +361,4 @@ For example, running `rtlat_perf` produces:
 
 ## Additional ESOS Resources
 
-See: <https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/buildroot/k3_buildroot/esos>
+See the [ESOS development documentation](https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/buildroot/k3_buildroot/esos) (in Chinese).

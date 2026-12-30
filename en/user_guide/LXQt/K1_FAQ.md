@@ -128,9 +128,7 @@ Confirm the storage medium as follows:
 - Check whether an SD card is installed.
 - If the storage medium cannot be confirmed, select the **eMMC image**.
 
-Download URL:
-
-<https://www.spacemit.com/community/resources-download/Images%20Collects/K1/Bianbu>
+[Download Bianbu images for K1](https://www.spacemit.com/community/resources-download/Images%20Collects/K1/Bianbu)
 
 ![Image download example](static/FAQ18.png)
 

@@ -272,7 +272,7 @@ remmina
 ##### 连接网络
 
 - 若以太网已连接：继续执行后续步骤。
-- 若以太网未连接：系统将识别为离线环境，请转入 [**首次使用（未初始化）- 阶段一场景二**](#ubuntu-wifi-scene2) 完成网络配置后，再继续执行后续步骤。
+- 若以太网未连接：系统将识别为离线环境，请转入 <a href="#ubuntu-wifi-scene2"><strong>首次使用（未初始化）- 阶段一场景二</strong></a> 完成网络配置后，再继续执行后续步骤。
 
 
 **Step 1：** 执行用户切换操作，切换为普通用户；示例账号为 `bianbu`，实际需替换为前期自行创建的账号名。
@@ -387,9 +387,7 @@ remmina
 
 ## Windows 11
 
-下载 **MobaXterm** 串口调试工具，官方参考链接：
-
-<https://mobaxterm.mobatek.net/>
+下载 [MobaXterm](https://mobaxterm.mobatek.net/) 串口调试工具。
 
 下载 **RealVNC** 客户端或者 **TigerVNC** 客户端。
 
@@ -665,7 +663,7 @@ XDG_RUNTIME_DIR="$XDG_RUNTIME_DIR" WAYLAND_DISPLAY="$WAYLAND_DISPLAY" wayvnc 0.0
 ##### 连接网络
 
 - 若以太网已连接：继续执行后续步骤。
-- 若以太网未连接：系统将识别为离线环境，请转入 [**首次使用（未初始化）- 阶段一场景二**](#windows-wifi-scene2) 完成网络配置后，再继续执行后续步骤。
+- 若以太网未连接：系统将识别为离线环境，请转入 <a href="#windows-wifi-scene2"><strong>首次使用（未初始化）- 阶段一场景二</strong></a> 完成网络配置后，再继续执行后续步骤。
 
 **Step 1：** 执行用户切换操作，切换为普通用户；示例账号为 `bianbu`，实际需替换为前期自行创建的账号名。
 

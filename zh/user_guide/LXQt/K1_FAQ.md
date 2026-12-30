@@ -128,9 +128,7 @@ MUSE Pi Pro 支持两种存储介质：
 - 查看是否插入 SD 卡。
 - 如无法确认，优先选择 **eMMC 镜像**。
 
-下载地址：
-
-<https://www.spacemit.com/community/resources-download/Images%20Collects/K1/Bianbu>
+[下载 K1 的 Bianbu 镜像](https://www.spacemit.com/community/resources-download/Images%20Collects/K1/Bianbu)
 
 ![镜像下载示例](static/FAQ6.png)
 

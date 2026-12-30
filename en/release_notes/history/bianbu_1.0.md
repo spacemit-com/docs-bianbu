@@ -21,7 +21,7 @@ Based on **Ubuntu 24.04 LTS** and with **deep optimizations for the RISC-V archi
 ### Migration Recommendation
 
 To continue receiving feature updates, security patches, and enhanced RISC-V platform support, **users are strongly encouraged to upgrade to the Bianbu V2.x series**.  
-For detailed upgrade instructions, please refer to: **[User Guide — System Upgrade](/en/user_guide/GNOME/upgrade.md)**.
+For detailed upgrade instructions, please refer to: **[User Guide — System Upgrade](../../user_guide/GNOME/upgrade.md)**.
 
 ## V1.0 release note
 

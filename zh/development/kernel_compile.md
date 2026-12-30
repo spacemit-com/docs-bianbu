@@ -14,7 +14,7 @@ sidebar_position: 1
 
 ## 环境要求
 
-- 交叉编译（x86_64 宿主机）：使用官方工具链，下载地址 <http://archive.spacemit.com/toolchain/>，例如 `spacemit-toolchain-linux-glibc-x86_64-v1.0.0.tar.xz`：
+- 交叉编译（x86_64 宿主机）：下载[官方工具链](https://archive.spacemit.com/toolchain/)，例如 `spacemit-toolchain-linux-glibc-x86_64-v1.0.0.tar.xz`：
 
   ```shell
   sudo tar -Jxf /path/to/spacemit-toolchain-linux-glibc-x86_64-v1.0.0.tar.xz -C /opt
