@@ -19,6 +19,30 @@ Signed-By: /usr/share/keyrings/bianbu-archive-keyring.gpg
 - 使用此源即可安装到后续的 V4.0.x（如 V4.0.1）发布的包。
 - 如需下载源码，请将`Types: deb`改成`Types: deb deb-src`。
 
+## V4.0.10 更新说明
+
+发布日期：2026-12-30
+
+**板级支持包（BSP）版本**：[V1.1.1](https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/buildroot/k3_buildroot/release_notes/bl-v1.1.y.md)
+
+### LXQt 桌面
+
+- 软件源新增 NetBird 客户端（`netbird`）和图形界面（`netbird-ui-gtk3`），可用于远程访问内网设备。
+- 修复了使用远程桌面客户端时音量面板无响应的问题。
+- 改进了 x86 应用在 RISC-V 平台上的兼容性和运行性能。
+
+### Bianbu 基础组件
+
+- K3 的 UEFI 固件现支持通过 ACPI（高级配置与电源接口）启动系统。
+- Linux 内核从 6.18.3 升级到 6.18.58，OpenSBI 升级到 1.9。
+- 修复了通过 DisplayPort 连接的显示器有时无法点亮的问题。
+- 将 USB 设为第二启动介质时，插入 USB 设备不再导致烧录速度异常。
+
+### 镜像与在线升级
+
+- [下载 K3 的 LXQt 和 Minimal 镜像](https://archive.spacemit.com/image/k3/version/bianbu/v4.0.10/)
+- 截至 2026-12-30，V4.0.10 尚未开放在线升级。使用 U-Boot 启动的设备可在线升级至 V4.0.9。
+
 ## V4.0.9 更新说明
 
 发布日期：2026-12-08

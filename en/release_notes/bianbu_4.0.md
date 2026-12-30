@@ -19,6 +19,30 @@ Signed-By: /usr/share/keyrings/bianbu-archive-keyring.gpg
 - Using this repository enables installation of packages released in subsequent V4.0.x versions, such as V4.0.1.
 - To download source packages, change `Types: deb` to `Types: deb deb-src`.
 
+## V4.0.10 Release Notes
+
+**Release Date:** 2026-12-30
+
+**Board Support Package (BSP):** [V1.1.1 (in Chinese)](https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/buildroot/k3_buildroot/release_notes/bl-v1.1.y.md)
+
+### LXQt Desktop
+
+- The Bianbu repository now offers the NetBird client (`netbird`) and its graphical interface (`netbird-ui-gtk3`) for remote access to devices on private networks.
+- Fixed an issue that caused the volume panel to stop responding when using a remote desktop client.
+- Improved the compatibility and performance of x86 applications on RISC-V.
+
+### Bianbu Core Components
+
+- K3 devices with UEFI firmware can now boot using the Advanced Configuration and Power Interface (ACPI).
+- Updated the Linux kernel from 6.18.3 to 6.18.58 and OpenSBI to 1.9.
+- Fixed an issue that sometimes prevented displays connected via DisplayPort from turning on.
+- Fixed an issue that affected flashing speeds when a USB device was connected and USB was the second boot option.
+
+### Images and Online Upgrades
+
+- [Download the LXQt and Minimal images for K3](https://archive.spacemit.com/image/k3/version/bianbu/v4.0.10/)
+- As of 2026-12-30, online upgrades to V4.0.10 were not yet available. Devices using U-Boot could upgrade online to V4.0.9.
+
 ## V4.0.9 Release Notes
 
 **Release Date:** 2026-12-08
